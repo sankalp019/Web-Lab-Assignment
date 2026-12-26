@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="weather.js" defer></script>
+</head>
+<body>
+  <main><h1>API Lab</h1>
+    <section><h2>Pokémon browser</h2>
+      <form id="pokemon-form"><label>Name <input id="pokemon-name" placeholder="Pikachu"></label><button>Search</button></form>
+      <div id="pokemon-status" role="status"></div><div id="pokemon-card"></div>
+      <h3>Browse</h3><div class="actions"><button id="previous" disabled>Previous</button>
+      <button id="next">Next</button><button id="timing">Compare request timing</button></div>
+      <p id="page-label">Page 1</p><div id="pokemon-grid" class="cards"></div><p id="timing-result" role="status"></p>
+    </section>
+    <section><h2>Weather search</h2>
+      <form id="weather-form"><label>City <input id="city" placeholder="Jaipur"></label>
+      <label>Compare city (optional) <input id="compare" placeholder="Delhi"></label><button>Search weather</button></form>
+      <p id="weather-status" role="status"></p><div id="weather-results" class="cards"></div>
+    </section>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

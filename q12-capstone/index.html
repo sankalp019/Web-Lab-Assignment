@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Desk</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="chat.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <h1>Study Desk</h1><p>Plan your study tasks and ask the helper for guidance.</p>
+    <form id="task-form">
+      <label>Task <input id="task-text" required maxlength="120" placeholder="Read CSS notes"></label>
+      <label>Due date <input id="due" type="date"></label>
+      <label>Priority <select id="priority"><option>Low</option><option selected>Medium</option><option>High</option></select></label>
+      <button>Add</button>
+    </form>
+    <div class="filters" aria-label="Task filters">
+      <button data-filter="all" aria-pressed="true">All</button>
+      <button data-filter="active" aria-pressed="false">Active</button>
+      <button data-filter="done" aria-pressed="false">Done</button>
+    </div>
+    <ul id="tasks"></ul>
+    <p id="remaining" role="status"></p>
+    <button id="clear">Clear completed</button>
+  </main>
+  <script src="app.js" defer></script>
+  <button id="chat-toggle" aria-expanded="false" aria-controls="chat-panel" aria-label="Toggle study chat">Chat</button>
+  <aside id="chat-panel" aria-label="Study helper" hidden>
+    <header><strong>Study helper</strong><button id="chat-clear" type="button">Clear chat</button></header>
+    <div id="messages" role="log" aria-live="polite"></div>
+    <p id="typing" hidden>Typing...</p>
+    <div id="quick"><button type="button" data-question="How should I prioritise tasks?">Prioritise tasks</button>
+      <button type="button" data-question="Suggest a short study routine.">Study routine</button></div>
+    <form id="chat-form"><label>Message <input id="message" maxlength="500" required autocomplete="off"></label>
+      <button id="send">Send</button></form>
+    <small>Messages are saved in this browser. Avoid sharing secrets.</small>
+  </aside>
+</body>
+</html>

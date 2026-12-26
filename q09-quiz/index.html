@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Basics Quiz</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <main class="quiz">
+    <section id="start-screen">
+      <h1>Web Basics Quiz</h1>
+      <label>Difficulty <select id="difficulty"><option value="20">Easy</option><option value="15" selected>Medium</option><option value="8">Hard</option></select></label>
+      <button id="start">Start quiz</button>
+    </section>
+    <section id="quiz-screen" hidden>
+      <p id="progress"></p><p id="time" role="status"></p>
+      <progress id="bar" max="15" value="15" aria-label="Time remaining"></progress>
+      <h2 id="question"></h2><div id="options"></div><p id="feedback" role="status"></p>
+    </section>
+    <section id="result-screen" hidden>
+      <h2>Results</h2><p id="score"></p>
+      <form id="score-form">
+        <label>Player name <input id="player" maxlength="30" required></label>
+        <button type="button" id="emoji-toggle" aria-expanded="false">Choose emoji</button>
+        <div id="picker" hidden>
+          <div id="categories"></div><label>Search emoji <input id="emoji-search" type="search"></label>
+          <div id="emojis"></div>
+        </div>
+        <p id="chosen"></p><button id="save-score">Save score</button>
+      </form>
+      <h3>Top 5</h3><ol id="leaderboard"></ol>
+      <button id="reset-board">Reset leaderboard</button>
+      <button id="again">Play again</button>
+    </section>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

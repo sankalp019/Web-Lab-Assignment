@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #203044; background: #f4f6fa; font: 16px/1.6 system-ui, sans-serif; }
+img { max-width: 100%; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid #007d83; outline-offset: 3px; }
+[hidden], .hidden { display: none !important; }
+
+body { padding: 1rem; }
+.app { max-width: 480px; margin: 2rem auto; background: white; padding: 1.25rem; border-radius: 16px; box-shadow: 0 5px 18px #20304420; }
+form { display: grid; gap: .7rem; }
+label { display: grid; gap: .25rem; }
+input, select, button { min-width: 0; padding: .45rem .65rem; border: 1px solid #a8bac8; border-radius: 7px; }
+button { background: #e5eef2; color: #203044; }
+button[aria-pressed="true"] { background: #00676c; color: white; }
+.filters { display: flex; gap: .4rem; margin: 1rem 0; }
+ul { padding: 0; list-style: none; }
+.task { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; padding: .65rem; margin: .5rem 0;
+  background: #f4f6fa; border-left: 5px solid #8194a1; border-radius: 5px; }
+.task .text { flex: 1 1 120px; overflow-wrap: anywhere; }
+.task input { width: 1.1rem; height: 1.1rem; }
+.task.done .text { text-decoration: line-through; opacity: .65; }
+.task.overdue { background: #ffe3e3; color: #8a1515; }
+.task.low { border-color: #4d9e78; } .task.medium { border-color: #cb8c26; } .task.high { border-color: #c44242; }
+.task small { flex-basis: 100%; }
+
+#chat-toggle { position: fixed; right: 1rem; bottom: 1rem; border-radius: 50%; width: 56px; height: 56px;
+  background: #00676c; color: white; z-index: 10; }
+#chat-panel { position: fixed; right: 1rem; bottom: 5rem; width: min(360px, calc(100vw - 2rem));
+  max-height: min(75dvh, 650px); overflow: auto; background: white; border: 1px solid #a8bac8;
+  border-radius: 14px; padding: .8rem; box-shadow: 0 5px 20px #20304444; z-index: 10; }
+#chat-panel header { display: flex; justify-content: space-between; align-items: center; }
+#messages { max-height: 32dvh; min-height: 90px; overflow: auto; display: flex; flex-direction: column; gap: .5rem; }
+.bubble { margin: 0; padding: .5rem .7rem; border-radius: 10px; max-width: 90%; overflow-wrap: anywhere; }
+.user { align-self: flex-end; background: #d4f1e9; } .assistant { align-self: flex-start; background: #e5eef2; }
+#quick { display: flex; flex-wrap: wrap; }
+@media (max-width: 400px) { #chat-panel { right: .5rem; width: calc(100vw - 1rem); bottom: 4.5rem; } }

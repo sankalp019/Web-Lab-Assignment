@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Illustrated landscape 1">
+<rect width="480" height="300" fill="hsl(170,45%,78%)"/>
+<circle cx="365" cy="65" r="34" fill="hsl(170,65%,93%)"/>
+<path d="M0 220 L110 90 L220 205 L305 115 L480 228 V300 H0Z" fill="hsl(170,40%,48%)"/>
+<path d="M0 245 Q100 175 220 240 T480 205 V300 H0Z" fill="hsl(170,42%,31%)"/>
+</svg>

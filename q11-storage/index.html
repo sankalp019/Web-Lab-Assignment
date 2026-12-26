@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Storage Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem("web-lab:theme:v1") || "light"; }
+    catch { document.documentElement.dataset.theme = "light"; }
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Storage Lab</h1><button id="theme">Switch theme</button>
+    <nav><a href="todo/index.html">Persistent to-do</a> · <a href="quiz/index.html">Persistent quiz</a>
+    · <a href="tracker.html">Expense tracker</a> · <a href="weather.html">Weather cache</a></nav>
+    <p>Tasks, scores, theme and sample weather results are saved on this browser origin.</p>
+  </main>
+  <script src="theme.js" defer></script>
+</body>
+</html>

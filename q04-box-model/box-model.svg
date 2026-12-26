@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250">
+<rect x="1" y="1" width="478" height="248" rx="8" fill="#f8d5a8"/>
+<rect x="22" y="32" width="436" height="195" fill="#e5ca8d"/>
+<rect x="38" y="48" width="404" height="163" fill="#b9d99b"/>
+<rect x="62" y="75" width="356" height="110" fill="#a5d6ee"/>
+<g font-family="system-ui,sans-serif" font-size="13" fill="#203044" text-anchor="middle">
+<text x="240" y="22">Margin: 0px 0px 16px</text><text x="240" y="44">Border: 2px</text>
+<text x="240" y="65">Padding: 20px</text><text x="240" y="135">Content: 644 × 323px</text>
+<text x="240" y="242">Computed box-model values</text></g></svg>
